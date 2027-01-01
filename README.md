@@ -66,6 +66,10 @@ The research is at an early stage. A local proof of concept processed a small sy
 - No expectation that the system will recognize every conversation or alert; not a replacement for certified assistive, emergency or safety equipment.
 - Intended as a public-interest open-source project. Third-party model and dataset licenses will be reviewed separately.
 
+## Research updates
+
+- [2027-01-01: Human speech and overlapping voice baseline experiments](docs/research/2027-01-01.md)
+
 ## Follow the research
 
 Watch or star this repository if you would like to follow its development. We will post progress, reproducible evaluations, demonstrated results and limitations as the research develops.
