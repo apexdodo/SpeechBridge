@@ -1,5 +1,7 @@
 # SpeechBridge
 
+**English** · [Русский](README.ru.md)
+
 **A local-first audio intelligence engine for a more accessible world.**
 
 > Research in progress · Early prototype · Not yet a production-ready accessibility tool
